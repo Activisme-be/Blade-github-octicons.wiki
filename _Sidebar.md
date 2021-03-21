@@ -1,2 +1,2 @@
-* [[Core concepts]]
+* Core concepts
    * [[Repositories]]
